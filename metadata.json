@@ -1,0 +1,7 @@
+{
+  "name": "Theyyam Trails",
+  "description": "An application to help users explore Theyyam performances in Kerala by surfacing curated itineraries, upcoming events, and map-based travel planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
